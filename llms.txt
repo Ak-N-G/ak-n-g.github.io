@@ -1,0 +1,170 @@
+# Akshar Nath Gorain (Akshar Gorain)
+
+> AI Researcher & Systems Engineer. I compress heavy neural networks into efficient on-device models and ship them across firmware, phones and the web. Co-builder at CURAA.
+
+I'm a B.Tech CSE student (3rd year) at Techno India University, Kolkata (2024-2028). My work spans Computer Vision, Knowledge Distillation, and Edge AI — taking heavy models (ResNet18 to MobileNetV2) and squeezing them into efficient on-device deployments. International Champion at COMSYS Hackathon 7, co-author at IEEE SPACE 2026, Top 5 Best Poster at IndiSetu 2026. Co-authored "Edge-AI Chip: AI Without the Cloud" (Tech Darshi Magazine, Sept 2026), "AI in Cancer Detection" (Oct 2026, Issue 8, p. 19) and "AI in Wildlife Conservation and Species Tracking" (Nov 2026, Issue 9, p. 21) with Dr. Kalpita Dutta.
+
+Location: Kolkata, India. Open to research collaborations, internships, and engineering opportunities. Email: workforakng@gmail.com
+
+## Links
+
+- [github](https://github.com/workforakng)
+- [linkedin](https://www.linkedin.com/in/ak-n-g)
+- [portfolio](https://workforakng.github.io)
+- [orcid](https://orcid.org/0009-0002-0083-3654)
+- [kaggle](https://www.kaggle.com/aksharnathgorain)
+- [devfolio](https://devfolio.co/@workforakng/projects)
+- [researchgate](https://www.researchgate.net/profile/Akshar-Gorain)
+- [email](mailto:workforakng@gmail.com)
+- [resume](https://workforakng.github.io/RESUME.pdf)
+- [cv](https://workforakng.github.io/CV.pdf)
+
+## Research
+
+### Progressive Knowledge Distillation for Military Vehicle Classification on Edge Devices
+Accepted and presented. IEEE SPACE, Bengaluru, 2026. Lines: Vision, Edge
+
+CNN-to-CNN and CNN-to-Transformer multi-teacher distillation with INT8 quantization for low-power mobile deployment. A ResNet-18 student achieves 89.38% accuracy; the 1.6 MB TFLite model runs on Android in 100-300 ms.
+
+### EdgeRF: Sub-Megabyte Drone Controller Identification at Low SNR
+In preparation. IEEE RadarConf, 2027. Lines: Signals, Edge
+
+99.89% across 17 RC drone controllers with one SNR-agnostic model (prior best 95.62%), in a 0.59 MB INT8 model at about 2 ms per CPU inference. Re-evaluates the DroneRF dataset for train/test leakage.
+
+### Liver and Tumour Segmentation from CT Scans
+Poster. IndiSetu Kolkata, 2026. Lines: Vision
+
+Top 5 Best Poster. SLIC-superpixel post-processing on a fine-tuned Swin-UNet lifts tumour precision from 0.875 to 0.982 on LiTS (131 CT volumes), with liver Dice 0.86. Benchmarked against SAM2, MedSAM, MobileSAM and PicoSAM.
+
+### Multiscript Handwritten Character Segmentation & Recognition
+COMSYS 2026, Skoda Auto University, Czech Republic. Lines: Vision
+
+International Champion (Rank #1, Score 0.755) at COMSYS Hackathon 7. Lazy Dataset training, YOLOv8-MSER triple-layer detection, ConvNeXt-EfficientNet ensemble with script-aware filtering.
+
+## Projects
+
+### HeartSense (2026)
+Creator. Lines: Vision, Signals, Edge, Product
+
+Contactless vital-signs screening — 5 vitals, 100% on-device at 60 FPS.
+
+rPPG screening of 5 vitals (heart rate, SpO2, respiration, HRV, stress) from a 30-second camera scan. CameraX AE/AWB-locked capture, 478-landmark MediaPipe micro-ROIs, POS/CHROM + Butterworth DSP with adaptive Kalman tracking, live 60 FPS BVP waveform, native clinical PDF report. GitHub: private repo (to be open-sourced later)
+
+Stack: Kotlin, Jetpack Compose, MediaPipe, CameraX, DSP
+
+### EdgeRF (2026)
+Lead Researcher. Lines: Signals, Edge
+
+RF drone-controller identification — 99.89% across 17 RC controllers, 0.59 MB INT8.
+
+PyTorch edge RF signal classification with INT8 quantization. Achieved 99.89% accuracy across 17 RC drone controllers with a single 0.59 MB INT8 model at ~2 ms CPU inference. Identified train/test leakage in published DroneRF benchmarks.
+
+Stack: PyTorch, Edge AI, INT8, Signal DSP
+
+### VaaniKavach (2026)
+Co-Developer. Lines: Signals, Edge, Product
+
+On-device AI voice clone scam defense.
+
+On-device voice armor against AI voice-clone scam calls: distilled anti-spoofing (AASIST to TFLite), multilingual coercion-pattern classifier (Bengali/Hindi), family alert mesh, SHA-256 hash-chained evidence ledger.
+
+Stack: PyTorch, TFLite, Security, Android
+
+### EdgeECG (2026)
+Co-Developer. Lines: Signals, Edge, Product
+
+Battery-powered 3-lead ECG platform — ESP32-S3 Rust firmware + BLE Compose client.
+
+Battery-powered 3-lead ECG screening, 100% on-device analysis: dual AD8232 + ESP32-S3 with Rust firmware, BLE to a Kotlin/Compose app sharing the Rust analysis engine, graded PDF reports.
+
+Stack: ESP32-S3, Rust, BLE, Kotlin
+
+### Delta Terminal (2026)
+Systems & Quant Architect. Lines: Product
+
+Institutional crypto futures/options terminal — Five-Gate theta engine, multi-alpha interference.
+
+Institutional crypto futures and options terminal: BTC/ETH chains with Greeks/IV/OI, Delta-THETA harvesting, Five-Gate regime filter (ADX, IV Rank, Vol Ratio), neural-ensemble inference, fee-aware signal engine, headless CLI for AI agents. Rust core, ~90MB RAM, sub-ms paths.
+
+Stack: Rust, Python, Flask, AsyncIO, Socket.IO
+
+### ShareBite Platform
+Full-Stack Lead. Lines: Product
+
+Full-stack food rescue platform — UN SDG 2, real-time ledger, cross-role logging.
+
+Production food-rescue engine (UN SDG 2): real-time surplus ledger, automated category safety windows. Next.js 14, PostgreSQL, Prisma, NextAuth.
+
+Stack: Next.js 14, PostgreSQL, Prisma, NextAuth
+
+### Legilimens (2025-2026)
+Creator. Lines: Product
+
+Real-time classroom confusion radar — hybrid BM25 + vector voice explanations.
+
+Students press one button when lost. The system captures lecture context, retrieves the right explanation from a hybrid BM25 + vector knowledge vault, and replies with a personalized voice explanation within seconds. Professors get a live view of where the class lost the thread. FastAPI backend, Next.js frontend, fully on-prem.
+
+Stack: FastAPI, WebSockets, sqlite-vec, Next.js
+
+### CURAA (2024-now)
+Technical co-founder. Lines: Signals, Edge, Product
+
+AI collar that listens to what pets can't say.
+
+Smart dog collar mapping a dog's sounds and movement to behaviour. ESP8266/ESP32-S3 firmware, TinyML bio-acoustic engine under 200 KB, Flutter app, Cloudflare backend. Selected for Atal Incubation Centre.
+
+Stack: ESP32, TinyML, Flutter, React, Cloudflare Workers
+
+### Vision Knowledge Distillation (2024-2026)
+Researcher. Lines: Vision, Edge
+
+Shrinking big vision models until they fit in a pocket.
+
+Progressive teacher-assistant-student distillation squeezing ResNet and ViT-scale models into small deployable students. Tested on CIFAR-10, MedMNIST, and a 6-class military vehicle dataset.
+
+Stack: PyTorch, Attention transfer, ViT, ONNX
+
+### Liver Tumor Segmentation (2026)
+Researcher. Lines: Vision
+
+SLIC superpixel + Swin-UNet medical CT segmentation (IndiSetu 2026).
+
+SLIC superpixel consensus + Swin-UNet for liver tumor segmentation on LiTS dataset. Top 5 Best Poster at IndiSetu 2026 AI Healthcare Summit.
+
+Stack: Swin-UNet, MedSAM, PyTorch
+
+### Water Quality Prediction
+ML models predicting 6 water pollutants — AICTE Gov. internship project.
+
+Machine learning system predicting six major water pollutants from historical environmental monitoring station data. Multi-target regression with data preprocessing, evaluation, and inference workflow.
+
+Stack: Python, Machine Learning
+
+## Milestones
+
+- 2026: International Champion, COMSYS Hackathon 7 (Jadavpur University / Skoda Auto University, Czech Republic)
+- 2026: Co-author & presenter, IEEE SPACE 2026 (Bengaluru)
+- 2026: Top 5 Best Poster, IndiSetu 2026 (Kolkata)
+- 2026: 3rd Prize, HexaFalls 2 (Accio Relevance, JIS University, Team Traction)
+- 2026: 3rd Prize, Made in JIS Celeb Edition 2026 (Team CURAA)
+- 2026: Co-authored "Edge-AI Chip: AI Without the Cloud" in Techdarshi Magazine (Sept 2026)
+- 2026: Co-authored "AI in Cancer Detection" in Tech Darshi Magazine (Oct 2026, Issue 8, p. 19)
+- 2026: Co-authored "AI in Wildlife Conservation and Species Tracking" in Tech Darshi Magazine (Nov 2026, Issue 9, p. 21)
+- 2026: AI-ML Virtual Internship (AICTE x EduSkills, Google for Developers) — completed Aug-Oct 2026
+- 2025-26: Cloud and GenAI certifications (Google Cloud, AWS)
+- 2024-26: Undergraduate AI Researcher, Techno India University
+- 2024-2028: B.Tech CSE, Techno India University (CGPA 7.69, Sem 4)
+
+## Education
+
+- 2021: CBSE Class X, Guru Gobind Singh Public School, Bokaro (84.60%)
+- 2023: CBSE Class XII, Guru Gobind Singh Public School, Bokaro (77.83%)
+- 2024-2028: B.Tech, Computer Science and Engineering, Techno India University, Kolkata (CGPA 7.69)
+
+## Tools
+
+- Vision: PyTorch, YOLOv8, ConvNeXt, EfficientNet, Swin Transformer, SLIC Superpixels, SAM family, MediaPipe, TensorFlow Lite
+- Signals: DSP filtering, rPPG (POS / CHROM), RF classification, AASIST anti-spoofing
+- Edge: ESP32, TinyML, TFLite Micro, Knowledge distillation, INT8, ONNX, BLE
+- Product: Next.js, FastAPI, Flask, Kotlin, Flutter, PostgreSQL, Docker
+- Languages: Python, C/C++, Rust, Kotlin, Dart, Solidity, SQL, Bash, PHP
